@@ -1,0 +1,38 @@
+{
+    "total_parts":  5,
+    "chunk_size":  2081713620,
+    "part_sizes":  [
+                       2081713620,
+                       2081713620,
+                       2081713620,
+                       2081713620,
+                       2081713619
+                   ],
+    "parts":  [
+                  {
+                      "file":  "iqu-expressive.zip.001",
+                      "size":  2081713620,
+                      "sha256":  "1f8677312d4f41f76050a1b3189d9eeb746468a9e9997a1deede7a54ee518368"
+                  },
+                  {
+                      "file":  "iqu-expressive.zip.002",
+                      "size":  2081713620,
+                      "sha256":  "91ef6e60ca2a60e152b32fdd88db5cbabf44696eb2093610333410eb6335ce46"
+                  },
+                  {
+                      "file":  "iqu-expressive.zip.003",
+                      "size":  2081713620,
+                      "sha256":  "262d4db704c17ec72817fa64996303b265ee15380dc0e088f11d7dea4be848c0"
+                  },
+                  {
+                      "file":  "iqu-expressive.zip.004",
+                      "size":  2081713620,
+                      "sha256":  "09d59426af97c2d02b2f6ab2f39ed80b4ae9063d140a9baec1ccae57863f84d7"
+                  },
+                  {
+                      "file":  "iqu-expressive.zip.005",
+                      "size":  2081713619,
+                      "sha256":  "89277cc2e06fccae64df3ec58622b53b9dba36862da7f78c81cc988806c96ba5"
+                  }
+              ]
+}
